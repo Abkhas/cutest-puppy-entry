@@ -287,9 +287,9 @@ def draw_puppy():
         E(ex, ey, 112, 135, EYE)
         E(ex, ey - 6, 92, 114, IRIS)
         E(ex, ey - 6, 56, 70, EYE)
-        cx, cy = R(ex - 34, ey - 50)
-        circle(cx, cy, 32, WHITE)          # big catchlight
-        cx, cy = R(ex + 36, ey + 44)
+        cx, cy = R(ex + side * 34, ey - 50)
+        circle(cx, cy, 32, WHITE)          # big catchlight (outer-upper)
+        cx, cy = R(ex - side * 36, ey + 44)
         circle(cx, cy, 15, WHITE)          # small second catchlight
         # lightly droopy lower lid: fur just kissing the bottom of the eye
         E(ex, ey + 108, 112, 42, FUR_LIGHT)
